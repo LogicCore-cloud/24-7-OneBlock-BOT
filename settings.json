@@ -1,13 +1,13 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "lunarsaga302.mcsh.io",
-    "password": "25565",
+    "username": "SoloCloudHosting",
+    "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "us6.bytenut.cc",
-    "port": 4520,
+    "ip": "lunarsaga302.mcsh.io",
+    "port": 25565,
     "version": "1.20.1",
     "try-creative": false
   },
